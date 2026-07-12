@@ -206,7 +206,7 @@ Because CockroachDB is Postgres wire-protocol compatible, the `postgres` adapter
 
 ## Contributing
 
-Issues and PRs welcome. See [CONTRIBUTING.md](./CONTRIBUTING.md). This is early — the risk rule set especially benefits from real-world false-positive/false-negative reports.
+Issues and PRs welcome. 
 
 ## License
 
